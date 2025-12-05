@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Auto Close Timer",
+  "version": "1.0",
+  "description": "Set timer untuk auto-close tab saat waktu habis",
+  "permissions": [
+    "tabs",
+    "storage"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "48": "icon.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "48": "icon.png"
+  }
+}
